@@ -1,89 +1,16 @@
-# Upwork-Test
+Google Drive: https://drive.google.com/file/d/1NR0AC5T3WTmklDnUTUz8_clLJUC5xias/view?usp=sharing
 
-A Node.js/Express API server project built with TypeScript.
+Challenges:
 
-## Features
+During Manual Test:
+1. Clicking Skip Button during Onboard with the Questionnaires, it does allow the User to Skip and the Modal continues to be displays. Also, tried to answer all surveys and the modal still doesn't Exit. For me to navigate outside of the Modal, I had to change the URL manually.
 
-- ⚡ Express.js server
-- 📘 TypeScript for type safety
-- 🎯 ESLint for code quality
-- 🎨 Prettier for code formatting
-- 🔧 Development and production modes
+2. Selecting an Option from the survey I created doesn't respond during selection. However, I was able to select after some time.
 
-## Prerequisites
-
-- Node.js (v16 or higher)
-- npm or yarn
-
-## Installation
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-## Development
-
-Start the development server:
-```bash
-npm run dev
-```
-
-The server will run on `http://localhost:3000`
-
-## Available Scripts
-
-- `npm run dev` - Start development server with ts-node
-- `npm run build` - Compile TypeScript to JavaScript
-- `npm start` - Run production server
-- `npm run lint` - Run ESLint
-- `npm run format` - Format code with Prettier
-
-## Project Structure
-
-```
-upwork-test/
-├── src/
-│   └── index.ts              # Main application entry point
-├── dist/                     # Compiled JavaScript (generated)
-├── .github/
-│   └── copilot-instructions.md
-├── .eslintrc.json            # ESLint configuration
-├── .prettierrc                # Prettier configuration
-├── tsconfig.json             # TypeScript configuration
-├── package.json              # Project dependencies
-├── .gitignore                # Git ignore rules
-└── README.md                 # This file
-```
-
-## API Endpoints
-
-- `GET /` - Welcome message
-- `GET /api/health` - Health check endpoint
-
-## Configuration
-
-### Environment Variables
-
-- `PORT` - Server port (default: 3000)
-
-Create a `.env` file in the project root to override defaults:
-```
-PORT=3001
-```
-
-### Code Style
-
-The project uses ESLint and Prettier to maintain code consistency. Run the following commands:
-
-```bash
-npm run lint    # Check for code issues
-npm run format  # Automatically format code
-```
-
-## License
-
-MIT
+3. The project I created isn't in the List of my AI Projects.
 
 
-This is a testing
+During Automation:
+1. Prompting or creating successful Login for the website deals with another domain (google) if manual Login is skipped. Also, the Manual Login requires a Pin that is sent to the registered email address, which is another domain outside of the website that is being tested
+
+2. During the login test using Cypress, the e2e failed due to timing issue as the assertion expects something yet it have the reached the timeout. Probably fix is extending the wait time in the test files.
